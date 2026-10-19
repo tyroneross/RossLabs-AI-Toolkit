@@ -19,6 +19,7 @@ Self-contained plugin repositories indexed by the RossLabs AI Toolkit marketplac
 | prompt-builder | [tyroneross/prompt-builder](https://github.com/tyroneross/prompt-builder) | Prompt Policy Engine for classification, rewrite, and scoring | 0.1.3 |
 | pyramid-principle | [tyroneross/pyramid-principle](https://github.com/tyroneross/pyramid-principle) | Pyramid Principle writing skills for short-form, long-form, presentations, and audit | 0.1.3 |
 | spectra | [tyroneross/spectra](https://github.com/tyroneross/spectra) | Cross-platform capture, demo, and tagged content library | 0.3.3 |
+| rosslabs-designer | [tyroneross/rosslabs-designer](https://github.com/tyroneross/rosslabs-designer) | Default designer for any UI, with saved style preferences | 1.2.0 |
 | mockup-gallery | [tyroneross/mockup-gallery](https://github.com/tyroneross/mockup-gallery) | Visual mockup review with component-level ratings | 0.5.2 |
 | replit-migrate | [tyroneross/replit-migrate](https://github.com/tyroneross/replit-migrate) | Migrate Replit apps to web or native targets | 0.1.2 |
 | web-scraper | [tyroneross/blog-content-scraper](https://github.com/tyroneross/blog-content-scraper) | Blog and news content extraction | 0.5.2 |

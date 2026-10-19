@@ -201,6 +201,18 @@
       "category": "Research"
     },
     {
+      "name": "rosslabs-designer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tyroneross/rosslabs-designer.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
       "name": "mockup-gallery",
       "source": {
         "source": "url",
