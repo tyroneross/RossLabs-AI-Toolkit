@@ -67,7 +67,6 @@ Use it for features, refactors, migrations, and schema changes: anything that to
 | Plugin | Version | What it does |
 |--------|---------|--------------|
 | [agent-builder](https://github.com/tyroneross/agent-builder) | `0.3.1` | Design and evaluate agentic harnesses — playbooks plus a catalog of architectures, memory substrates, and production patterns. |
-| [agent-astronomer](https://github.com/tyroneross/agent-astronomer) | `0.1.0` | Query your local skill, agent, and plugin library from any conversation. Wraps the Agent Astronomer CLI as MCP tools. |
 | [prompt-builder](https://github.com/tyroneross/prompt-builder) | `0.1.3` | Prompt Policy Engine — classify, diagnose, rewrite, and score prompts by model tier and deployment. |
 | [pyramid-principle](https://github.com/tyroneross/pyramid-principle) | `0.1.3` | Barbara Minto's Pyramid Principle as composable writing skills — short-form, long-form, presentations, and audit. |
 
@@ -77,7 +76,6 @@ Use it for features, refactors, migrations, and schema changes: anything that to
 |--------|---------|--------------|
 | [showcase](https://github.com/tyroneross/showcase) | `0.1.2` | **Deprecated — use `spectra`.** Folded into `spectra` v0.2.0 via `spectra_library`; migrate with `spectra_library action="migrate-from-showcase"`. |
 | [spectra](https://github.com/tyroneross/spectra) | `0.3.3` | Content capture + polished demo pipeline for marketing — screenshots, videos, and usage sequences across web/macOS/iOS/watchOS, plus `spectra_demo` (spotlight focus, lower-third captions, multi-segment merge) and a tagged library (find, gallery, export, migrate-from-showcase). |
-| [rosslabs-designer](https://github.com/tyroneross/rosslabs-designer) | `1.2.0` | Default designer for any UI — apps, mobile, terminals, documents, reports, presentations. Research-backed UX plus your saved style preferences; standalone or as a design consultant to another agent. |
 | [mockup-gallery](https://github.com/tyroneross/mockup-gallery) | `0.5.2` | Visual mockup review with component-level ratings, auto-save to file, and Claude Code integration. |
 | [replit-migrate](https://github.com/tyroneross/replit-migrate) | `0.1.2` | Migrate Replit apps to web (Vercel) or native (iOS/macOS) with encoded lessons from real migrations. |
 | [web-scraper](https://github.com/tyroneross/blog-content-scraper) | `0.5.2` | Intelligent web scraper for extracting blog and news content from any website. |
@@ -148,13 +146,11 @@ claude plugin install api-registry@rosslabs-ai-toolkit
 
 # Agents & prompts
 claude plugin install agent-builder@rosslabs-ai-toolkit
-claude plugin install agent-astronomer@rosslabs-ai-toolkit
 claude plugin install prompt-builder@rosslabs-ai-toolkit
 claude plugin install pyramid-principle@rosslabs-ai-toolkit
 
 # Capture, design & research
 claude plugin install spectra@rosslabs-ai-toolkit
-claude plugin install rosslabs-designer@rosslabs-ai-toolkit
 claude plugin install mockup-gallery@rosslabs-ai-toolkit
 claude plugin install replit-migrate@rosslabs-ai-toolkit
 claude plugin install web-scraper@rosslabs-ai-toolkit

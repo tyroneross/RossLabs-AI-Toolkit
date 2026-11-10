@@ -257,27 +257,6 @@
       ]
     },
     {
-      "name": "rosslabs-designer",
-      "description": "Default designer for any UI: apps, mobile, terminals, documents, reports and presentations. Applies research-backed UX with your saved style preferences; standalone or as a design consultant to another agent.",
-      "author": {
-        "name": "Tyrone Ross"
-      },
-      "source": {
-        "source": "github",
-        "repo": "tyroneross/rosslabs-designer"
-      },
-      "repository": "https://github.com/tyroneross/rosslabs-designer",
-      "category": "design",
-      "keywords": [
-        "design",
-        "ux",
-        "ui",
-        "information-design",
-        "accessibility",
-        "style-profile"
-      ]
-    },
-    {
       "name": "mockup-gallery",
       "description": "Visual mockup review with component-level ratings",
       "author": {
@@ -315,28 +294,6 @@
         "marketing",
         "demo-recording",
         "accessibility"
-      ]
-    },
-    {
-      "name": "agent-astronomer",
-      "description": "Query local Claude Code skills, agents, and plugins from any conversation",
-      "author": {
-        "name": "Tyrone Ross"
-      },
-      "source": {
-        "source": "github",
-        "repo": "tyroneross/agent-astronomer",
-        "path": "plugin"
-      },
-      "repository": "https://github.com/tyroneross/agent-astronomer",
-      "category": "developer-tools",
-      "keywords": [
-        "skills",
-        "plugins",
-        "agents",
-        "search",
-        "library",
-        "catalog"
       ]
     },
     {
