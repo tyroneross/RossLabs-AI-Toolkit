@@ -9,11 +9,11 @@
   "name": "Tyrone Ross"
  },
  "verifiedAgainst": [
-  "/Users/tyroneross/dev/git-folder/rosslabs-agent-harness/.harness/models.json",
-  "/Users/tyroneross/dev/git-folder/atomize-ai/lib/config/llm-config.ts",
-  "/Users/tyroneross/dev/git-folder/build-loop/references/model-taxonomy.json",
-  "/Users/tyroneross/dev/git-folder/build-loop-memory/indexes/project-catalog.md",
-  "/Users/tyroneross/.claude/plugins/installed_plugins.json"
+  "<repos-root>/rosslabs-agent-harness/.harness/models.json",
+  "<repos-root>/atomize-ai/lib/config/llm-config.ts",
+  "<repos-root>/build-loop/references/model-taxonomy.json",
+  "<repos-root>/build-loop-memory/indexes/project-catalog.md",
+  "~/.claude/plugins/installed_plugins.json"
  ],
  "layers": [
   {
