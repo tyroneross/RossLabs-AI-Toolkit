@@ -122,7 +122,7 @@ Run a lightweight verdict-gated search over modular lesson memory before repeati
 
 ## Repo-Local Authoring Artifacts
 
-This repository still contains `commands/`, `agents/`, and `hooks/` directories as local authoring helpers, but the docs-backed plugin interface is the bundled skills. For the current setup notes, see [docs/codex-plugin-setup.md](/Users/tyroneross/Desktop/git-folder/build-loop-auto-research/docs/codex-plugin-setup.md).
+This repository still contains `commands/`, `agents/`, and `hooks/` directories as local authoring helpers, but the docs-backed plugin interface is the bundled skills. For the current setup notes, see [docs/codex-plugin-setup.md](docs/codex-plugin-setup.md).
 
 ## Local Scripts
 
@@ -161,7 +161,7 @@ Use it when:
 
 ## Research Basis
 
-See [docs/research-basis.md](/Users/tyroneross/Desktop/git-folder/build-loop-auto-research/docs/research-basis.md) for the papers and engineering implications that shaped the workflow.
+See [docs/research-basis.md](docs/research-basis.md) for the papers and engineering implications that shaped the workflow.
 
 ## Validation
 

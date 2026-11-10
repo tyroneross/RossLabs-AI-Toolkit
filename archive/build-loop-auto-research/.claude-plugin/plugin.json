@@ -10,7 +10,7 @@
   "agents": "./agents",
   "hooks": "./hooks/hooks.json",
   "skills": "./skills",
-  "homepage": "https://github.com/tyroneross/build-loop-auto-research",
+  "homepage": "https://github.com/tyroneross/RossLabs-AI-Toolkit/tree/main/archive/build-loop-auto-research",
   "license": "MIT",
   "keywords": [
     "autoresearch",
